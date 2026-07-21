@@ -1,0 +1,16 @@
+# Ignore python venv
+.venv/
+venv/
+ENV/
+
+# Ignore the split zip archive parts
+*.zip
+*.z0*
+
+# Ignore the extracted raw dataset directory 
+bev_heba/birds-eye-view-master/raw_date/
+
+# Ignore typical python cache and OS junk
+__pycache__/
+*.pyc
+.DS_Store

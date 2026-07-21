@@ -1,0 +1,7 @@
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+*.data-* filter=lfs diff=lfs merge=lfs -text
+birds-eye-view-master/data/saved_models/incp4/graph.pbtxt filter=lfs diff=lfs merge=lfs -text
+birds-eye-view-master/incp4/graph.pbtxt filter=lfs diff=lfs merge=lfs -text
